@@ -115,7 +115,7 @@ MIT. See [LICENSE](LICENSE).
 
 ## Related
 
-- [prompt-templates](https://github.com/0xelitesystem/prompt-templates), production prompts targeting LLM failure modes
+- [failure-mode-prompts](https://github.com/0xelitesystem/failure-mode-prompts), production prompts targeting LLM failure modes
 - [byok-patterns](https://github.com/0xelitesystem/byok-patterns), BYOK reference implementations
 - [readme-slop-checker](https://github.com/0xelitesystem/readme-slop-checker), audit a README for AI cliches
 - [claude-skills-templates](https://github.com/0xelitesystem/claude-skills-templates), five reference Claude Skill patterns
